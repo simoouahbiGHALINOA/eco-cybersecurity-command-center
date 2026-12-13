@@ -440,13 +440,13 @@ NEXT to: Ghali and Noa
 <!-- Account verification: simoouahbiGHALINOA -->
 
 <!-- ECO-SYS PROFILE START -->
-## 🛡️ 🎯 🎛️ 📊 🧰 🫘 🦋 Cybersecurity Command Center
+## 🛡️ Cybersecurity Command Center
 
-**About:** Go cybersecurity command center for incident, control and response operations.
+**About 🎯:** Go cybersecurity command center for incident, 🎛️ control and response operations. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-cybersecurity-command-center/](https://simoouahbighalinoa.github.io/eco-cybersecurity-command-center/)
+📊 **Website:** [https://simoouahbighalinoa.github.io/eco-cybersecurity-command-center/](https://simoouahbighalinoa.github.io/eco-cybersecurity-command-center/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🫘
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦋 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
